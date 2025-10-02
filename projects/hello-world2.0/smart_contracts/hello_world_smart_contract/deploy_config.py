@@ -36,7 +36,7 @@ def deploy() -> None:
             )
         )
 
-    name = "world"
+    name = "osama"
     response = app_client.send.hello(args=HelloArgs(name=name))
     logger.info(
         f"Called hello on {app_client.app_name} ({app_client.app_id}) "
